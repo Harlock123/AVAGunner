@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAGunner's icon: the view out of a starship's rear gun port, a glowing gun sight locked on a neon wireframe
+       raider closing in, another behind it, twin laser bolts converging from the gun barrels, in our own colours
+       and shapes. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it.
+       AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <radialGradient id="space" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#14104a"/>
+      <stop offset="1" stop-color="#04030f"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#space)"/>
+    <!-- stars streaming away -->
+    <g stroke="#9ab8ff" stroke-width="3" stroke-linecap="round">
+      <path d="M48 46 L36 34"/><path d="M210 44 L222 32"/><path d="M40 150 L24 154"/><path d="M218 156 L234 160"/>
+      <path d="M90 30 L86 18"/><path d="M170 30 L174 18"/>
+    </g>
+    <!-- a distant raider -->
+    <g fill="none" stroke="#ff4ad8" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M184 62 L198 70 L212 62 L198 80 Z M198 70 L198 80"/>
+    </g>
+    <!-- the raider in the sight: a wireframe wedge with swept wings -->
+    <g fill="none" stroke="#3affd8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M88 104 L128 120 L168 104 L128 146 Z"/>
+      <path d="M128 120 L128 146 M88 104 L112 128 M168 104 L144 128"/>
+    </g>
+    <!-- the gun sight -->
+    <g fill="none" stroke="#ffd84a" stroke-width="6" stroke-linecap="round">
+      <circle cx="128" cy="124" r="50"/>
+      <path d="M128 60 V82 M128 166 V188 M64 124 H86 M170 124 H192"/>
+    </g>
+    <!-- twin bolts from the gun barrels in the bottom corners -->
+    <path d="M40 240 L104 156" stroke="#ff6a3a" stroke-width="8" stroke-linecap="round"/>
+    <path d="M216 240 L152 156" stroke="#ff6a3a" stroke-width="8" stroke-linecap="round"/>
+    <path d="M52 224 L96 166 M204 224 L160 166" stroke="#ffe08a" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#4a5aca" stroke-opacity="0.7" stroke-width="5"/>
+</svg>

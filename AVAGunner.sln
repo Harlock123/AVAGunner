@@ -5,6 +5,10 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AVAGunner", "AVAGunner.csproj", "{F8D65360-3865-4B78-892B-1DEC834253C4}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AVAGunner.Tests", "tests\AVAGunner.Tests\AVAGunner.Tests.csproj", "{30600DE2-EFA1-4397-B872-20283A10859F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,8 +31,23 @@ Global
 		{F8D65360-3865-4B78-892B-1DEC834253C4}.Release|x64.Build.0 = Release|Any CPU
 		{F8D65360-3865-4B78-892B-1DEC834253C4}.Release|x86.ActiveCfg = Release|Any CPU
 		{F8D65360-3865-4B78-892B-1DEC834253C4}.Release|x86.Build.0 = Release|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Debug|x64.Build.0 = Debug|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Debug|x86.Build.0 = Debug|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Release|x64.ActiveCfg = Release|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Release|x64.Build.0 = Release|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Release|x86.ActiveCfg = Release|Any CPU
+		{30600DE2-EFA1-4397-B872-20283A10859F}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{30600DE2-EFA1-4397-B872-20283A10859F} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal

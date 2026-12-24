@@ -76,12 +76,23 @@ every push to `main`. Each download is one self-contained executable: no .NET in
 needed.
 
 ```bash
-tar -xzf AVAGunner-linux-arm64.tar.gz      # or linux-x64, linux-arm, osx-arm64, osx-x64
+tar -xzf AVAGunner-linux-arm64.tar.gz      # or linux-x64, linux-arm
 ./AVAGunner
 ```
 
-On Windows, unzip `AVAGunner-win-x64.zip` (or `-win-arm64`) and run `AVAGunner.exe`. On macOS, if
-Gatekeeper refuses to open it, run `xattr -d com.apple.quarantine AVAGunner` once.
+- **Windows**: unzip `AVAGunner-win-x64.zip` (or `-win-arm64`, `-win-x86`) and run `AVAGunner.exe`.
+- **macOS**: untar `AVAGunner-osx-arm64.tar.gz` (Apple silicon) or `-osx-x64` (Intel) and open `AVAGunner.app`. It isn't
+  signed with an Apple developer ID, so the first time macOS won't open it: choose **Done**, then open
+  **System Settings › Privacy & Security**, scroll down to the note about AVAGunner and click **Open Anyway**. If macOS
+  says instead that the app "is damaged and can't be opened", clear the download mark once in Terminal, in the
+  folder the app is in, then open it:
+  ```bash
+  xattr -dr com.apple.quarantine AVAGunner.app
+  ```
+- **Linux**: untar and run `./AVAGunner`. To put it in the app launcher with its icon, run `./AVAGunner install-desktop` once
+  (`uninstall-desktop` takes it out; after moving the game, install again).
+
+`AVAGunner --version` prints the version and exits.
 
 ### Linux: sound and gamepads
 

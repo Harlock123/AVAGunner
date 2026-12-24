@@ -6,11 +6,23 @@
     <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <!-- The release version: the program prints it when asked for its version, and the macOS build puts it in Info.plist. -->
+    <Version>1.1.0</Version>
+    <!-- The .exe's icon on Windows (Explorer, shortcuts, the taskbar). Assets/make-icons.sh makes it from AppIcon.svg. -->
+    <ApplicationIcon>Assets\AppIcon.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
     <Folder Include="Models\" />
-    <AvaloniaResource Include="Assets\**" />
+    <!-- The window's icon comes from AppIcon.ico; the icon's sources, its script and the macOS .icns stay out. -->
+    <AvaloniaResource Include="Assets\**" Exclude="Assets\*.svg;Assets\*.sh;Assets\*.icns;Assets\AppIcon.png" />
+    <!-- The 512 px icon, which install-desktop writes out for Linux app launchers. -->
+    <EmbeddedResource Include="Assets\AppIcon.png" LogicalName="AppIcon.png" />
+    <!-- The tests are their own project (tests/AVAGunner.Tests). -->
+    <None Remove="tests\**" />
+    <Compile Remove="tests\**" />
+    <EmbeddedResource Remove="tests\**" />
+    <InternalsVisibleTo Include="AVAGunner.Tests" />
   </ItemGroup>
 
   <ItemGroup>
